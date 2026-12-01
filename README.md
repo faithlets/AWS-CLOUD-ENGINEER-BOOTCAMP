@@ -169,9 +169,6 @@ Configured secure communication between application services and databases withi
 Certificate
 Successfully completed the AWS Cloud Engineering Bootcamp and gained hands-on experience across AWS infrastructure, security, networking, containerization, and database services.
 
-Disclaimer
-All activities documented in this repository were performed in authorized training environments and AWS lab environments for educational purposes only.
-
 Author
 Faith Mathapelo Letsoara
 
